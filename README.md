@@ -1,16 +1,14 @@
-## Hi there 👋
+# Salom, men Dilnavoz 👋
 
-<!--
-**dilnavozjumanazarova6-bit/dilnavozjumanazarova6-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Men haqimda
+- 🎓 Talabaman
+- 📚 Operatsion tizimlar va Algoritmlar fanlarini o'rganyapman
 
-Here are some ideas to get you started:
+## Texnologiyalar
+- Python
+- Figma
+- Git va GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Loyihalarim
+- **Mazali**: retseptlar sayti dizayni (Figma, ishlanmoqda)
+- **Saylov natijalari**: `Counter` yordamida g'olib, foizlar va ikkinchi turni aniqlovchi Python dasturi
